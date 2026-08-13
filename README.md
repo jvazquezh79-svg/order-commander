@@ -5,15 +5,24 @@
 
 Una campaña de cinco misiones en la que el participante convierte una señal de demanda bajo presión en una promesa ejecutable y una recuperación controlada. Todo el simulador —lógica, narrativa, ilustraciones y evaluación— vive en **un solo archivo HTML que funciona sin conexión**.
 
+## ▶ Jugar ahora
+
+### **https://jvazquezh79-svg.github.io/order-commander/**
+
+Se abre directo en el navegador. No hay que descargar ni instalar nada.
+
 ---
 
 ## Cómo usarlo
 
-1. Descarga [`index.html`](index.html) (botón **Raw** → guardar como).
-2. Ábrelo con doble clic en cualquier navegador. No requiere instalación, servidor ni conexión a internet.
-3. Escribe un alias de equipo, elige nivel y pulsa **Iniciar campaña**.
+**En línea:** entra al [enlace de arriba](https://jvazquezh79-svg.github.io/order-commander/) y empieza.
 
-No hay nada que configurar. El archivo pesa ~2.3 MB porque las ilustraciones vienen incrustadas.
+**Sin conexión**, para aulas sin internet o para conservar una copia:
+
+1. Descarga [`index.html`](index.html) (botón **Raw** → guardar como). Asegúrate de guardarlo con extensión `.html`.
+2. Ábrelo con doble clic en cualquier navegador.
+
+En ambos casos: escribe un alias de equipo, elige nivel y pulsa **Iniciar campaña**. No hay nada que configurar. El archivo pesa ~2.3 MB porque las ilustraciones vienen incrustadas; una vez cargado, funciona sin red.
 
 ### Requisitos
 
@@ -157,11 +166,13 @@ Para solicitar uso institucional o docente, contacta al autor.
 <details>
 <summary><b>English summary</b></summary>
 
+**Play now: https://jvazquezh79-svg.github.io/order-commander/**
+
 **Order Commander · The Promise Under Pressure**, version 2.2, is a single-file, offline supply-chain control-tower simulator. Five missions, 22 scenes, roughly 55–60 minutes.
 
 Participants separate forecast signals from confirmed demand, compute ATP and time-phased CTP coverage, build a defensible phased promise, allocate under a BOM constraint without consuming protected inventory, run a War Room after a disruptive event, and close with KPI interpretation and a control routine.
 
-Download `index.html` and open it in any 2024-or-newer browser. Nothing is installed and nothing is transmitted. Progress stays in local storage for 12 hours or until **Erase progress** is pressed. Results export to a 74-column CSV.
+Open the link above, or download `index.html` and run it in any 2024-or-newer browser. Nothing is installed and nothing is transmitted. Progress stays in local storage for 12 hours or until **Erase progress** is pressed. Results export to a 74-column CSV.
 
 The interface, scenes, glossary, and report are fully bilingual — switch with the **EN/ES** button in the top bar.
 
